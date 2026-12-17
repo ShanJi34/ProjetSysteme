@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-#!/usr/bin/env python3	
-# -*- coding: utf-8 -*-
 """
 Projet Système (HAI724I) - ICo & Géomatique 2026-2027
 
