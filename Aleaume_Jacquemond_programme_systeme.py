@@ -144,8 +144,8 @@ def main():
     base = sys.argv[1]
     tag = [m.lower() for m in sys.argv[2:]]
     
-    if not os.path(base):
-        print("f{base} n'est pas un répertoire valide.")
+    if not os.path.isdir(base):
+        print(f"{base} n'est pas un répertoire valide.")
         sys.exit(1)
     
     donnees = construire_dictionnaire(base)
